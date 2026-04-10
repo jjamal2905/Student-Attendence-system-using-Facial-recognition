@@ -1,0 +1,14 @@
+{
+  "assignments": [
+    {
+      "teacherUsername": "Aditya",
+      "courseId": "BCA",
+      "assignedAt": "2025-06-01T17:35:09.995Z"
+    },
+    {
+      "teacherUsername": "juned",
+      "courseId": "BCA",
+      "assignedAt": "2026-02-18T17:26:06.767Z"
+    }
+  ]
+}
